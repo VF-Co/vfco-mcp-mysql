@@ -1,0 +1,4 @@
+vfco-mcp-mysql
+*.exe
+.env
+.envrc
